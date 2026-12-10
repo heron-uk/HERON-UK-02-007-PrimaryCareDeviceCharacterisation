@@ -16,4 +16,11 @@ results[["lsc"]] <- summariseLargeScaleCharacteristics(
                     "drug_exposure")
 )
 
+results[["chars_iud"]] <- summariseCharacteristics(
+  cdm$iud |>
+    requireAge(ageRange = c(18,55)) |>
+    requireSex(sex = "Female"),
+  otherVariables = c("brand"),
+  strata = list("duration")
+  )
 
