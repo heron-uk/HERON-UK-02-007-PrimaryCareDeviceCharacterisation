@@ -14,6 +14,7 @@ library(PatientProfiles)
 library(CohortCharacteristics)
 library(odbc)
 library(RPostgres)
+library(readr)
 
 # database metadata and connection details
 # The name/ acronym for the database
