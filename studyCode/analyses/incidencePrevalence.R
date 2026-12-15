@@ -27,7 +27,7 @@ cdm <- generateTargetDenominatorCohortSet(
   cdm = cdm,
   targetCohortTable = "diabetes",
   name = "prev_denominator",
-  ageGroup = list(c(0, 150)),
+  ageGroup = list(c(0, 150), c(0, 17), c(18, 64), c(65, 150)),
   sex = "Both",
   daysPriorObservation = 365,
   cohortDateRange = study_period
